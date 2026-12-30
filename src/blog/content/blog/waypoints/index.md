@@ -35,7 +35,7 @@ hidden: false
 <aside class="update-panel">
 <p class="update-panel__title">Update: December 30, 2026</p>
 
-There are now **five maps** available for Waypoints, up from the three covered in this review.
+There are now five maps available for Waypoints, up from the three covered in this review.
 
 </aside>
 

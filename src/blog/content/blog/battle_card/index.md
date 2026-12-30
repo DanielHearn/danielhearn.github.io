@@ -2,6 +2,7 @@
 category: "board-games"
 title: Battle Card Review
 date: "2024-01-27T12:00:00.000Z"
+updated_date: "2026-12-30T12:00:00.000Z"
 description: "Battle Card is a mostly successful attempt at recreating historical battles in a small scale."
 tags: ["Board Games", "Review", "Solo Review", "Recommend", "Print and Play"]
 thumbnail: "./battle_card.png"
@@ -16,18 +17,24 @@ cons:
   [
     "Lack of player agency will put many off as each map only has one or two strategies that are actually effective, without relying on luck to win battles",
     "Some maps can be lost very quickly if you get multiple bad rolls in the same turn",
-    "Not all maps of series 1 have been released yet",
     "Limited replayability after winning a map as I don’t feel there is much fun once you understand what strategy was needed",
   ]
 review: "Recommended"
 buy_links: ["Digital: https://www.postmarkgames.com/battle-card"]
-conclusion: "While I would first recommend other Postmark games such as Waypoints or Voyages for greater replayability and flexibility for solo and multiplayer, Battle Card still manages to fill the niche of small war games and I felt that it's worth the money, especially once the full series has been released. I also think this system has great potential for more complexity and agency if they experiment with larger maps."
+conclusion: "While I would first recommend other Postmark games such as Waypoints or Voyages for greater replayability and flexibility for solo and multiplayer, Battle Card still manages to fill the niche of small war games and I felt that it's worth the money, especially now that the full series has been released. I also think this system has great potential for more complexity and agency if they experiment with larger maps."
 relatedPosts:
   - "/waypoints/"
   - "/mindburners_into_the_void/"
   - "/doom_machine/"
 hidden: false
 ---
+
+<aside class="update-panel">
+<p class="update-panel__title">Update: December 30, 2026</p>
+
+There are now five maps in Battle Card series 1, up from the four covered in this review, which completes the series.
+
+</aside>
 
 ![Battle Card Series 1 Maps](./battle_card_spread.jpg)
 
@@ -41,7 +48,7 @@ _Take on iconic battles and campaigns of the Second World War in this collection
 
 ### Components
 
-Battle Card is the newest game series from Postmark Games and is solo only. The first series currently consists of 4 maps at time of review with another map coming in the future. The maps cover battles within the Second World War with each of these sharing common mechanics along with unique mechanics and rules based on the events of that battle such as reinforcements, air support or weather.
+Battle Card is the newest game series from Postmark Games and is solo only. The first series consists of five maps. The maps cover battles within the Second World War with each of these sharing common mechanics along with unique mechanics and rules based on the events of that battle such as reinforcements, air support or weather.
 
 Each map is available for print and play only with A4 and US letter versions. To play you also need a selection of coloured dice, ideally with two separate colours to indicate the sides of the battles. Eleven dice are required to play all of the maps.
 
@@ -65,8 +72,6 @@ _Battle Card Malayan map late into the game_
 I think at this point it's best to address the player agency problem that is often the main discussion about this game. While yes this isn’t a full war simulation due to the size and low complexity of the game, I would identify the aim of the game as understanding what actions had to be completed within the actual historical battle to win. I found that after losing or winning a map I knew what actions had resulted in the outcomes of the battle. Though this presents the issue that once you win a map you know how to repeat that win with only a few potential differences based on the randomness of the dice rolls.
 
 While the difficulty and complexity increases in each map if playing in release order, I found that the third and fourth maps had a much higher chance of being ruined due to bad luck at the beginning with any attempts to recover being near impossible due to the early loss of units.
-
-The fourth map was recently released at time of review with the final map in series 1 being released in the future, but Postmark Games rarely communicates the status of upcoming content outside of vague messages in their Discord server.
 
 Each map also includes historical notes explaining the history of the battle and how the objective of this map was influenced by the battle's events.
 
