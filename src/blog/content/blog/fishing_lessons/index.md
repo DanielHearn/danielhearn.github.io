@@ -31,9 +31,8 @@ cons:
 review: "Recommended"
 buy_links:
   [
-    "Print and Play: https://www.pnparcade.com/products/fishing-lessons",
+    "Print and Play: https://buttonshygames.itch.io/fishing-lessons",
     "Physical US: https://buttonshygames.com/products/fishing-lessons",
-    "Physical UK: https://buttonshygames.com/products/fishing-lessons-uk-only",
   ]
 conclusion: "Fishing Lessons is simple yet satisfying with just the right level of brain burning programming that doesn't feel overwhelming. I'm not always in the mood for it but when I do pick it up the available modes and modifiers make it easy to find the right difficulty for my mood."
 relatedPosts:
@@ -45,7 +44,7 @@ hidden: false
 
 ![Fishing Lessons](./fishing_lessons_10.jpg)
 
-I reviewed the print and play version from [PNP Arcade](https://www.pnparcade.com/products/fishing-lessons) for $3 (I got it on sale for only $2).
+I reviewed the print and play version from PNP Arcade for $3 (I got it on sale for only $2).
 
 Initially I wasn't sure about Fishing Lessons as I find games with programming mechanics a bit artificial with a painted on theme. But this one pleasantly surprised me and has become a go-to game when I want a more complex yet small puzzle to solve.
 

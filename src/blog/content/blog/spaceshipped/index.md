@@ -31,9 +31,8 @@ cons:
 review: "Recommended"
 buy_links:
   [
-    "Print and Play: https://www.pnparcade.com/products/spaceshipped",
+    "Print and Play: https://buttonshygames.itch.io/spaceshipped",
     "Physical US: https://buttonshygames.com/products/spaceshipped",
-    "Physical UK: https://buttonshygames.com/products/spaceshipped-uk-only",
   ]
 conclusion: "SpaceShipped has great potential but with significant flaws, the game feels like a space merchant adventure with only a few cards. But the randomness really reduces the potential fun and could be easily improved with a few tweaks to the damage numbers and encounter system."
 relatedPosts:
@@ -45,7 +44,7 @@ hidden: false
 
 ![SpaceShipped](./space_full.jpg)
 
-I reviewed the print and play version from [PNP Arcade](https://www.pnparcade.com/products/spaceshipped) for $3.
+I reviewed the print and play version from PNP Arcade for $3.
 
 ### Official Description
 

@@ -21,9 +21,8 @@ cons:
 review: "Recommended"
 buy_links:
   [
-    "Digital: https://www.pnparcade.com/products/the-royal-limited-1",
+    "Digital: https://buttonshygames.itch.io/the-royal-limited",
     "Physical US: https://buttonshygames.com/products/the-royal-limited",
-    "Physical UK: https://buttonshygames.com/products/the-royal-limited-uk-only",
   ]
 conclusion: "The Royal Limited manages to edge out the many decent but repetitive Button Shy Games with some simple yet clever mechanics that feels very satisfying to win. While the two current expansions add some additional variety and complexity I feel that the games system can be easily expanded and rethemed for mechanical variety like the ‘opolis games."
 relatedPosts:
@@ -35,7 +34,7 @@ hidden: true
 
 ![The Royal Limited Cards](./the_royal_limited_spread.jpg)
 
-I reviewed the print and play version from [PNP Arcade](https://www.pnparcade.com/products/the-royal-limited-1) for $3.
+I reviewed the print and play version from PNP Arcade for $3.
 
 I made many Button Shy Games from the 2023 Black Friday sales with The Royal Limited and Food Chain Island quickly becoming my favourite.
 

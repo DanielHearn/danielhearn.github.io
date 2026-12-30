@@ -32,9 +32,8 @@ cons:
   ]
 buy_links:
   [
-    "Print and Play: https://www.pnparcade.com/products/death-valley",
+    "Print and Play: https://buttonshygames.itch.io/death-valley",
     "Physical US: https://buttonshygames.com/products/death-valley",
-    "Physical UK: https://buttonshygames.com/products/death-valley-uk-only",
   ]
 conclusion: "Death Valley is a great solo tableau builder, with push your luck that gives tension when drawing facedown from the deck. Pulling off combos feels satisfying though the limited number of cards and mechanics impact the replayability and possible options."
 relatedPosts:
@@ -46,7 +45,7 @@ hidden: false
 
 ![Death Valley tuckbox and cards](./death_intro.jpg)
 
-I reviewed the print and play version from [PNP Arcade](https://www.pnparcade.com/products/death-valley) for $3.
+I reviewed the print and play version from PNP Arcade for $3.
 
 While Death Valley doesn't have much of a connection to me over in the UK and some of the references to locations are unknown to me, the game still manages to ooze style and backs it up with a fantastic tableau builder.
 

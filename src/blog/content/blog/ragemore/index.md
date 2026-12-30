@@ -26,12 +26,6 @@ cons:
     "Feels like it needed additional difficulty modes or mechanics",
     "My strategy to win was consistently available even with random card draws",
   ]
-buy_links:
-  [
-    "Print and Play: https://www.pnparcade.com/collections/solo-games/products/ragemore",
-    "Physical US: https://buttonshygames.com/products/ragemore",
-    "Physical UK: https://buttonshygames.com/products/ragemore-uk-only",
-  ]
 conclusion: "Ragemore feels underbaked, in theory the amount of choices per turn gives room for complexity but the strategy I found for winning ended up being consistently usable. The result is a game that feels like it needed an extra mechanic to still feel fun after 5 games."
 relatedPosts:
   - "/spaceshipped/"
@@ -40,7 +34,7 @@ relatedPosts:
 hidden: true
 ---
 
-I reviewed the print and play version from [PNP Arcade](https://www.pnparcade.com/collections/solo-games/products/ragemore) for $3.
+I reviewed the print and play version from PNP Arcade for $3.
 
 ### Official Description
 

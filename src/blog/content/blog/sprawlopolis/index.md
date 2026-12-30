@@ -31,9 +31,8 @@ cons:
   ]
 buy_links:
   [
-    "Print and Play: https://www.pnparcade.com/products/spawlopolis",
-    "Physical US: https://buttonshygames.com/products/sprawlopolis",
-    "Physical UK: https://buttonshygames.com/products/sprawlopolis-uk-only",
+    "Print and Play: https://buttonshygames.itch.io/sprawlopolis",
+    "Physical US: https://buttonshygames.com/products/sprawlopolis-1",
   ]
 conclusion: "Sprawlopolis is fantastic as a solo game with simple gameplay that manages to have plenty of depth with only 18 cards. Random scoring goals add so much replayability making it one of the best value Button Shy Games. Though the multiplayer is lacklustre so I would recommend trying purpose built multiplayer Button Shy Games or playing with the Interstate expansion with two copies of the base game."
 relatedPosts:

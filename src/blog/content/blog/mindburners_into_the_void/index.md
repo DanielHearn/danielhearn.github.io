@@ -23,7 +23,8 @@ cons:
 review: "Recommended"
 buy_links:
   [
-    "Print and Play: https://www.pnparcade.com/products/mindburners-into-the-void",
+    "Print and Play: https://doomthoughts.itch.io/mindburners-into-the-void",
+    "Physical US: https://www.thegamecrafter.com/games/mindburners:-into-the-void",
   ]
 conclusion: "Mindburners: Into the Void is a great small tableau builder with fantastic art and satisfying scoring mechanics. The games are quick and always get me playing multiple times in a row. Though the solo AI difficulty has high variance resulting in less satisfying wins."
 relatedPosts:

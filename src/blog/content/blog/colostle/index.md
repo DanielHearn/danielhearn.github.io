@@ -24,8 +24,8 @@ cons:
 review: "Highly Recommended"
 buy_links:
   [
-    "Digital: https://www.colostle.com/product-page/colostle-digital-content-pack",
-    "Physical: https://www.colostle.com/product-page/colostle-complete-edition-hardback",
+    "Digital: https://www.colostle.com/product-page/colostle-core-rulebook-digital-edition",
+    "Physical: https://www.colostle.com/product-page/colostle-core-rulebook",
   ]
 conclusion: "Colostle is a great solo journaling game, providing just enough theming and atmosphere for you to make up the context to connect everything together. The large rooms in an endless castle work well for providing a unique setting while the rest is somewhat traditional high fantasy making it a somewhat familiar roleplaying world. Resulting in both exploration and combat being satisfying and fun over your entire adventure."
 relatedPosts:

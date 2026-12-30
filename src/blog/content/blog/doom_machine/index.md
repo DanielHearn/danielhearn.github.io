@@ -31,7 +31,7 @@ cons:
 review: "Recommended"
 buy_links:
   [
-    "Print and Play: https://www.pnparcade.com/products/doom-machine",
+    "Print and Play: https://doomthoughts.itch.io/doom-machine",
     "Physical US: https://www.thegamecrafter.com/games/doom-machine1",
   ]
 conclusion: "Doom Machine is a fantastic dice-chucker with plenty of mechanics to reduce randomness, with some of the most satisfying gameplay I’ve had in a small game with nail-biting difficulty adding to replayability."
@@ -44,7 +44,7 @@ hidden: false
 
 ![Doom Machine](./dm_intro.jpg)
 
-I bought Doom Machine from [PNP Arcade](https://www.pnparcade.com/products/doom-machine) for $5.
+I bought Doom Machine from PNP Arcade for $5.
 
 Nathan Meunier really impressed me with Mindburners: Into The Void so when Doom Machine went on sale on PNPArcade I knew I needed to pick it up.
 
