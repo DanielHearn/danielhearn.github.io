@@ -972,6 +972,13 @@ em {
   .panel {
     padding: var(--spacing-4);
   }
+  /* Posts run edge to edge, giving the text more width */
+  .blog-post,
+  .blog-post + .panel {
+    margin-left: calc(-1 * var(--spacing-5));
+    margin-right: calc(-1 * var(--spacing-5));
+    border-radius: 0;
+  }
   .RecommendationTable {
     grid-template-columns: 1fr;
   }
