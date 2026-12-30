@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: My Solo Ranking of Button Shy Games
 date: "2023-05-09T19:00:00.00Z"
 updated_date: "2024-01-24T12:00:00.00Z"

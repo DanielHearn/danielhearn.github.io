@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: Galdor's Grip
 date: "2023-04-30T22:12:03.284Z"
 description: "TBC."

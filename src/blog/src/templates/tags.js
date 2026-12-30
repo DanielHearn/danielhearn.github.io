@@ -1,10 +1,10 @@
 import React from "react"
 import PropTypes from "prop-types"
 
-import Bio from "../components/bio"
 import Layout from "../components/layout"
 import Seo from "../components/seo"
-import { Link, graphql, withPrefix } from "gatsby"
+import { Link, graphql } from "gatsby"
+import PostList from "../components/postList"
 import { filterVisiblePosts } from "../utilities"
 
 const Tags = ({ pageContext, data, location }) => {
@@ -12,73 +12,25 @@ const Tags = ({ pageContext, data, location }) => {
   const { edges } = data.allMarkdownRemark
 
   return (
-    <Layout location={location} title={tag}>
-      <Bio />
-      <div>
-        {tag === "Review" ? <h2>Reviews</h2> : <h2>{tag}</h2>}
-        <ol style={{ listStyle: `none` }}>
-          {filterVisiblePosts(edges.map(edge => edge.node)).map(post => {
-            const { slug } = post.fields
-            const { title } = post.frontmatter
-            return (
-              <li key={slug} className="list-item">
-                <article
-                  className="post-list-item"
-                  itemScope
-                  itemType="http://schema.org/Article"
-                >
-                  <div>
-                    {post.frontmatter.thumbnail && (
-                      <img
-                        src={withPrefix(
-                          post.frontmatter.thumbnail.childImageSharp.resize.src
-                        )}
-                        alt={`Cover of ${title}`}
-                      />
-                    )}
-                  </div>
-                  <div>
-                    <header>
-                      <h2>
-                        <Link to={post.fields.slug} itemProp="url">
-                          <span itemProp="headline">{title}</span>
-                        </Link>
-                      </h2>
-                      <small>
-                        {post.frontmatter.date}
-                        {post.frontmatter.updated_date && (
-                          <span className="updated_date">
-                            {" "}
-                            (updated {post.frontmatter.updated_date})
-                          </span>
-                        )}
-                      </small>
-                    </header>
-                    <section>
-                      <p
-                        dangerouslySetInnerHTML={{
-                          __html: post.frontmatter.description || post.excerpt,
-                        }}
-                        itemProp="description"
-                      />
-                    </section>
-                  </div>
-                </article>
-              </li>
-            )
-          })}
-        </ol>
-        <Link to="/">Back home</Link>
-      </div>
+    <Layout location={location} title={tag} wide>
+      <header className="category-header">
+        <h1>{tag === "Review" ? "Reviews" : tag}</h1>
+      </header>
+      <PostList posts={filterVisiblePosts(edges.map(edge => edge.node))} />
+      <Link to="/">Back home</Link>
     </Layout>
   )
 }
 
-export const Head = ({ pageContext, data }) => {
+export const Head = ({ pageContext, location }) => {
   return (
     <Seo
       title={pageContext.tag}
       description={`All posts for the tag ${pageContext.tag}`}
+      pathname={location.pathname}
+      // Tag pages mix topics and overlap with the category pages, so keep
+      // them out of search results and let the category pages rank.
+      noindex
     />
   )
 }
@@ -118,6 +70,7 @@ export const pageQuery = graphql`
       totalCount
       edges {
         node {
+          excerpt
           fields {
             slug
           }
@@ -126,9 +79,10 @@ export const pageQuery = graphql`
             updated_date(formatString: "MMMM DD, YYYY")
             title
             description
+            review
             thumbnail {
               childImageSharp {
-                resize(width: 100, height: 100) {
+                resize(width: 600) {
                   src
                 }
               }

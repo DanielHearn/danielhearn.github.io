@@ -8,8 +8,6 @@
     "url": "https://github.com/gatsbyjs/gatsby/issues"
   },
   "dependencies": {
-    "@fontsource/merriweather": "^4.5.14",
-    "@fontsource/montserrat": "^4.5.14",
     "axios": "^1.4.0",
     "gatsby": "^5.9.0",
     "gatsby-plugin-feed": "^5.9.0",

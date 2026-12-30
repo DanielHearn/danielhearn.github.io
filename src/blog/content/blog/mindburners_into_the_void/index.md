@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: "Mindburners: Into the Void Review (Solo Mode)"
 date: "2023-08-31T12:12:03.284Z"
 description: "Mindburners Into the Void is a small but clever drafting tableau builder."

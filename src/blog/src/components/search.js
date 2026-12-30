@@ -1,30 +1,15 @@
 import React, { Component } from "react"
-import Axios from "axios"
 import * as JsSearch from "js-search"
 import { Link } from "gatsby"
 
 class Search extends Component {
   state = {
-    bookList: [],
-    search: [],
+    search: null,
     searchResults: [],
-    isLoading: true,
-    isError: false,
     searchQuery: "",
   }
-  /**
-   * React lifecycle method to fetch the data
-   */
-  async componentDidMount() {
-    Axios.get("/blog/post_feed-1.json")
-      .then(result => {
-        const bookData = result.data.items
-        this.setState({ bookList: bookData })
-        this.rebuildIndex(bookData)
-      })
-      .catch(err => {
-        this.setState({ isError: true })
-      })
+  componentDidMount() {
+    this.rebuildIndex(this.props.posts)
   }
 
   /**
@@ -51,7 +36,7 @@ class Search extends Component {
     search.addIndex("title")
     search.addIndex("tags")
     search.addDocuments(documents)
-    this.setState({ search: search, isLoading: false })
+    this.setState({ search })
   }
 
   /**
@@ -60,10 +45,12 @@ class Search extends Component {
    */
   searchData = e => {
     const { search } = this.state
-    if (search?.search) {
-      const queryResult = search.search(e.target.value)
-      this.setState({ searchQuery: e.target.value, searchResults: queryResult })
-    }
+    const searchQuery = e.target.value
+    // Always keep what was typed, even if the index isn't ready yet
+    this.setState({
+      searchQuery,
+      searchResults: search ? search.search(searchQuery) : [],
+    })
   }
   handleSubmit = e => {
     e.preventDefault()
@@ -88,7 +75,7 @@ class Search extends Component {
           {searchQuery && (
             <div>
               {searchResults?.length ? (
-                <ol style={{ listStyle: `none` }}>
+                <ol className="search-results" style={{ listStyle: `none` }}>
                   {searchResults.map(post => {
                     const title = post.title || post.slug
                     return (
@@ -101,7 +88,7 @@ class Search extends Component {
                           <div>
                             <header>
                               <h2>
-                                <Link to={post.url} itemProp="url">
+                                <Link to={post.id} itemProp="url">
                                   <span itemProp="headline">{title}</span>
                                 </Link>
                               </h2>

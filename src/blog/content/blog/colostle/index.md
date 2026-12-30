@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: Colostle Review
 date: "2023-10-20T12:00:00.000Z"
 description: "Colostle provides an engrossing world to explore as you journal your adventures."

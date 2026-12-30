@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: The Royal Limited Review
 date: "2024-02-04T12:00:00.000Z"
 description: "The Royal Limited is a fantastic strategic and thematic solo game."

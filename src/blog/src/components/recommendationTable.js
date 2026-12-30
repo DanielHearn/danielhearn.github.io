@@ -8,7 +8,7 @@ const RecommendationTable = ({ pros, cons }) => {
           <div className="RecommendationTable__header">Pros</div>
           <ul className="RecommendationTable__content">
             {pros.map((pro, i) => (
-              <li key={i}>+ {pro}</li>
+              <li key={i}>{pro}</li>
             ))}
           </ul>
         </div>
@@ -18,7 +18,7 @@ const RecommendationTable = ({ pros, cons }) => {
           <div className="RecommendationTable__header">Cons</div>
           <ul className="RecommendationTable__content">
             {cons.map((con, i) => (
-              <li key={i}>- {con}</li>
+              <li key={i}>{con}</li>
             ))}
           </ul>
         </div>

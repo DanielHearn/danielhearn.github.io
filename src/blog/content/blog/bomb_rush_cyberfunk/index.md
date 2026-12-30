@@ -1,4 +1,5 @@
 ---
+category: "video-games"
 title: Bomb Rush Cyberfunk  Review
 date: "2024-05-25T12:00:00.000Z"
 description: "The Royal Limited is a fantastic strategic and thematic solo game."

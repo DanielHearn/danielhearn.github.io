@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: Waypoints Review
 date: "2023-11-29T12:00:00.000Z"
 updated_date: "2023-11-30T12:00:00.000Z"

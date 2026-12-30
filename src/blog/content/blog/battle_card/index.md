@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: Battle Card Review
 date: "2024-01-27T12:00:00.000Z"
 description: "Battle Card is a mostly successful attempt at recreating historical battles in a small scale."

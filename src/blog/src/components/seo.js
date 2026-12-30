@@ -8,7 +8,13 @@
 import * as React from "react"
 import { useStaticQuery, graphql } from "gatsby"
 
-const Seo = ({ description, title, children }) => {
+/**
+ * `pathname` is the page's path including the /blog prefix (Gatsby's
+ * `location.pathname`). It is used for the canonical URL, so each page has
+ * one address search engines index. `noindex` keeps a page out of search
+ * results, e.g. a category with no visible posts yet.
+ */
+const Seo = ({ description, title, pathname, noindex, children }) => {
   const { site } = useStaticQuery(
     graphql`
       query {
@@ -16,6 +22,7 @@ const Seo = ({ description, title, children }) => {
           siteMetadata {
             title
             description
+            siteUrl
             social {
               twitter
             }
@@ -27,14 +34,20 @@ const Seo = ({ description, title, children }) => {
 
   const metaDescription = description || site.siteMetadata.description
   const defaultTitle = site.siteMetadata?.title
+  const canonical = pathname
+    ? `${site.siteMetadata.siteUrl}${pathname}`
+    : null
 
   return (
     <>
       <title>{defaultTitle ? `${title} | ${defaultTitle}` : title}</title>
       <meta name="description" content={metaDescription} />
+      {canonical && <link rel="canonical" href={canonical} />}
+      {noindex && <meta name="robots" content="noindex" />}
       <meta property="og:title" content={title} />
       <meta property="og:description" content={metaDescription} />
       <meta property="og:type" content="website" />
+      {canonical && <meta property="og:url" content={canonical} />}
       <style
         dangerouslySetInnerHTML={{
           __html: `

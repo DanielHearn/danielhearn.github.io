@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: My Top Solo Ranking of Board Games
 date: "2023-05-27T12:00:00.00Z"
 updated_date: "2024-01-24T12:00:00.00Z"

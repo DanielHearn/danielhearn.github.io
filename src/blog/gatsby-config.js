@@ -1,3 +1,5 @@
+const { categories } = require("./categories")
+
 const filterVisiblePosts = posts =>
   posts.filter(post => !post.frontmatter?.hidden)
 
@@ -20,6 +22,63 @@ const prefixThumbnailUrl = thumbnail => {
     },
   }
 }
+
+// One RSS feed per category, plus the combined feed at /rss.xml.
+// `categorySlug` is null for the combined feed.
+const feedQuery = categorySlug => `{
+  allMarkdownRemark(
+    sort: { frontmatter: { date: DESC } }
+    ${
+      categorySlug
+        ? `filter: { frontmatter: { category: { eq: "${categorySlug}" } } }`
+        : ""
+    }
+  ) {
+    nodes {
+      excerpt
+      html
+      fields {
+        slug
+      }
+      frontmatter {
+        title
+        date
+        hidden
+      }
+    }
+  }
+}`
+
+const serializeFeed = ({ query: { site, allMarkdownRemark } }) =>
+  filterVisiblePosts(allMarkdownRemark.nodes).map(node =>
+    Object.assign({}, node.frontmatter, {
+      description: node.excerpt,
+      date: node.frontmatter.date,
+      url: site.siteMetadata.siteUrl + node.fields.slug,
+      guid: site.siteMetadata.siteUrl + node.fields.slug,
+      custom_elements: [{ "content:encoded": node.html }],
+    })
+  )
+
+const feedSiteQuery = `
+  {
+    site {
+      siteMetadata {
+        title
+        description
+        siteUrl
+        site_url: siteUrl
+      }
+    }
+  }
+`
+
+const categoryFeeds = categories.map(category => ({
+  serialize: serializeFeed,
+  query: feedQuery(category.slug),
+  output: `/${category.slug}/rss.xml`,
+  title: `Gaming With Dan: ${category.name} RSS Feed`,
+}))
 
 module.exports = {
   siteMetadata: {
@@ -76,49 +135,15 @@ module.exports = {
     {
       resolve: `gatsby-plugin-feed`,
       options: {
-        query: `
-          {
-            site {
-              siteMetadata {
-                title
-                description
-                siteUrl
-                site_url: siteUrl
-              }
-            }
-          }
-        `,
+        query: feedSiteQuery,
         feeds: [
           {
-            serialize: ({ query: { site, allMarkdownRemark } }) => {
-              return filterVisiblePosts(allMarkdownRemark.nodes).map(node => {
-                return Object.assign({}, node.frontmatter, {
-                  description: node.excerpt,
-                  date: node.frontmatter.date,
-                  url: site.siteMetadata.siteUrl + node.fields.slug,
-                  guid: site.siteMetadata.siteUrl + node.fields.slug,
-                  custom_elements: [{ "content:encoded": node.html }],
-                })
-              })
-            },
-            query: `{
-              allMarkdownRemark(sort: {frontmatter: {date: DESC}}) {
-                nodes {
-                  excerpt
-                  html
-                  fields {
-                    slug
-                  }
-                  frontmatter {
-                    title
-                    date
-                  }
-                }
-              }
-            }`,
+            serialize: serializeFeed,
+            query: feedQuery(null),
             output: "/rss.xml",
             title: "Gaming With Dan RSS Feed",
           },
+          ...categoryFeeds,
         ],
       },
     },
@@ -156,6 +181,7 @@ module.exports = {
                   date(formatString: "MMMM DD, YYYY")
                   updated_date(formatString: "MMMM DD, YYYY")
                   tags
+                  category
                   thumbnail {
                     childImageSharp {
                       resize(width: 200, height: 200) {
@@ -177,6 +203,7 @@ module.exports = {
             description: node.frontmatter.description,
             thumbnail: prefixThumbnailUrl(node.frontmatter.thumbnail),
             tags: node.frontmatter.tags,
+            category: node.frontmatter.category,
             html: node.html,
             hidden: node.frontmatter.hidden,
           })),
@@ -192,6 +219,7 @@ module.exports = {
             description: node.frontmatter.description,
             thumbnail: prefixThumbnailUrl(node.frontmatter.thumbnail),
             tags: node.frontmatter.tags,
+            category: node.frontmatter.category,
             hidden: node.frontmatter.hidden,
           })),
         feedFilename: "post_feed",

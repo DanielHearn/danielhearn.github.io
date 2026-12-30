@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: Doom Machine Review
 date: "2023-10-08T12:00:00.000Z"
 description: "Doom Machine is a fantastic dice-chucker with punishing difficulty."

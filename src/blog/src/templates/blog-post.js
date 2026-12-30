@@ -7,6 +7,9 @@ import Seo from "../components/seo"
 import RecommendationTable from "../components/recommendationTable"
 import ReviewResult from "../components/reviewResult"
 import Tags from "../components/tags"
+import CoverPlaceholder from "../components/coverPlaceholder"
+import { tierClass } from "../tiers"
+import { getCategory } from "../../categories"
 import Lightbox from "yet-another-react-lightbox"
 import Captions from "yet-another-react-lightbox/plugins/captions"
 import "yet-another-react-lightbox/styles.css"
@@ -21,6 +24,7 @@ const BlogPostTemplate = ({
   const title = post.frontmatter.title
   const date = post.frontmatter.date
   const updated_date = post.frontmatter.updated_date
+  const category = getCategory(post.frontmatter.category)
 
   const [open, setOpen] = React.useState(false)
   const [images, setImages] = React.useState([])
@@ -61,15 +65,28 @@ const BlogPostTemplate = ({
   return (
     <Layout location={location} title={siteTitle}>
       <article
-        className="blog-post"
+        className={`blog-post panel category--${post.frontmatter.category}`}
         itemScope
         itemType="http://schema.org/Article"
       >
         <header>
+          {category && (
+            <p className="post-category">
+              <Link to={`/${category.slug}/`}>{category.name}</Link>
+            </p>
+          )}
           <h1 itemProp="headline">{title}</h1>
-          <p>{date}</p>
-          {updated_date && (
-            <p className="updated_date">Updated on {updated_date}</p>
+          <p className="post-meta">
+            <span>{date}</span>
+            {updated_date && <span>Updated {updated_date}</span>}
+          </p>
+          {post.frontmatter.review && (
+            <a
+              href="#verdict"
+              className={`badge ${tierClass(post.frontmatter.review)}`}
+            >
+              {post.frontmatter.review}
+            </a>
           )}
           {tags?.length && <Tags tags={tags} />}
         </header>
@@ -85,32 +102,23 @@ const BlogPostTemplate = ({
         )}
         {post.frontmatter.review && (
           <ReviewResult
-            game={post.frontmatter.title}
             review={post.frontmatter.review}
             conclusion={post.frontmatter.conclusion}
           />
         )}
-        {post.frontmatter.review && (
-          <span>
-            My review methodology is explained{" "}
-            <Link to="/review_methodology" itemProp="url">
-              here
-            </Link>
-          </span>
-        )}
         {post.frontmatter.buy_links && (
           <>
-            <h4>Available to Buy At</h4>{" "}
-            <ul>
+            <h4>Available to Buy At</h4>
+            <div className="buy-links">
               {Object.keys(post.frontmatter.buy_links).map(key => {
                 const parts = post.frontmatter.buy_links[key].split(": ")
                 return (
-                  <li key={key}>
-                    {parts[0]}: <a href={parts[1]}>{parts[1]}</a>
-                  </li>
+                  <a key={key} href={parts[1]}>
+                    {parts[0]} &#8599;
+                  </a>
                 )
               })}
-            </ul>
+            </div>
           </>
         )}
         <hr />
@@ -137,7 +145,7 @@ const BlogPostTemplate = ({
         )}
       </article>
       {relatedPosts?.edges?.length > 0 && (
-        <>
+        <section className="panel">
           <h3>Related Content</h3>
           <ol className="related-content" style={{ listStyle: `none` }}>
             {relatedPosts.edges
@@ -146,24 +154,24 @@ const BlogPostTemplate = ({
               .map(post => {
                 const title = post.frontmatter.title || post.fields.slug
                 return (
-                  <Link to={post.fields.slug} itemProp="url">
-                    <li key={post.fields.slug} className="list-item">
+                  <li key={post.fields.slug} className="list-item">
+                    <Link to={post.fields.slug} itemProp="url">
                       <article
                         className="post-list-item"
                         itemScope
                         itemType="http://schema.org/Article"
                       >
                         <div className="related-content__header">
-                          {post.frontmatter.thumbnail && (
+                          {post.frontmatter.thumbnail ? (
                             <img
-                              src={
-                                withPrefix(
-                                  post.frontmatter.thumbnail.childImageSharp
-                                    .resize.src
-                                )
-                              }
+                              src={withPrefix(
+                                post.frontmatter.thumbnail.childImageSharp
+                                  .resize.src
+                              )}
                               alt={`Cover of ${title}`}
                             />
+                          ) : (
+                            <CoverPlaceholder />
                           )}
                         </div>
                         <div className="related-content__title">
@@ -175,22 +183,23 @@ const BlogPostTemplate = ({
                           </header>
                         </div>
                       </article>
-                    </li>
-                  </Link>
+                    </Link>
+                  </li>
                 )
               })}
           </ol>
-        </>
+        </section>
       )}
     </Layout>
   )
 }
 
-export const Head = ({ data: { markdownRemark: post } }) => {
+export const Head = ({ data: { markdownRemark: post }, location }) => {
   return (
     <Seo
       title={post.frontmatter.title}
       description={post.frontmatter.description || post.excerpt}
+      pathname={location.pathname}
     />
   )
 }
@@ -213,6 +222,7 @@ export const pageQuery = graphql`
         date(formatString: "MMMM DD, YYYY")
         updated_date(formatString: "MMMM DD, YYYY")
         description
+        category
         tags
         pros
         cons
@@ -236,7 +246,7 @@ export const pageQuery = graphql`
             date(formatString: "MMMM DD, YYYY")
             thumbnail {
               childImageSharp {
-                resize(width: 200, height: 200) {
+                resize(width: 400, height: 400) {
                   src
                 }
               }

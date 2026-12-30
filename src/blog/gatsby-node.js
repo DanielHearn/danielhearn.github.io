@@ -9,10 +9,15 @@ const { kebabCase } = require("lodash")
 const path = require(`path`)
 const { createFilePath } = require(`gatsby-source-filesystem`)
 const axios = require(`axios`)
+const { categories, categorySlugs } = require(`./categories`)
 
 // Define the template for blog post
 const blogPost = path.resolve(`./src/templates/blog-post.js`)
 const tagTemplate = path.resolve(`./src/templates/tags.js`)
+const categoryTemplate = path.resolve(`./src/templates/category.js`)
+
+// Posts per page on category pages (a 3-column grid of two rows)
+const CATEGORY_PER_PAGE = 6
 
 /**
  * @type {import('gatsby').GatsbyNode['createPages']}
@@ -35,6 +40,7 @@ exports.createPages = async ({ graphql, actions, reporter }) => {
           }
           frontmatter {
             relatedPosts
+            category
           }
         }
       }
@@ -64,6 +70,13 @@ exports.createPages = async ({ graphql, actions, reporter }) => {
     posts.forEach((post, index) => {
       const previousPostId = index === 0 ? null : posts[index - 1].id
       const nextPostId = index === posts.length - 1 ? null : posts[index + 1].id
+
+      if (!categorySlugs.includes(post.frontmatter.category)) {
+        reporter.warn(
+          `Post ${post.fields.slug} has category "${post.frontmatter.category}". Expected one of: ${categorySlugs.join(", ")}`
+        )
+      }
+
       createPage({
         path: post.fields.slug,
         component: blogPost,
@@ -88,6 +101,37 @@ exports.createPages = async ({ graphql, actions, reporter }) => {
         tag: tag.fieldValue,
       },
     })
+  })
+
+  // Category pages, paginated: /<slug>/, then /<slug>/page/2/, and so on.
+  // Only visible posts are counted (the query above already excludes hidden ones).
+  categories.forEach(category => {
+    // The query above sorts oldest first, so reverse to show newest first.
+    const slugs = posts
+      .filter(post => post.frontmatter.category === category.slug)
+      .map(post => post.fields.slug)
+      .reverse()
+    const numPages = Math.max(1, Math.ceil(slugs.length / CATEGORY_PER_PAGE))
+    const pathFor = page =>
+      page === 1 ? `/${category.slug}/` : `/${category.slug}/page/${page}/`
+
+    for (let page = 1; page <= numPages; page++) {
+      createPage({
+        path: pathFor(page),
+        component: categoryTemplate,
+        context: {
+          category: category.slug,
+          slugs: slugs.slice(
+            (page - 1) * CATEGORY_PER_PAGE,
+            page * CATEGORY_PER_PAGE
+          ),
+          currentPage: page,
+          numPages,
+          prevPath: page > 1 ? pathFor(page - 1) : null,
+          nextPath: page < numPages ? pathFor(page + 1) : null,
+        },
+      })
+    }
   })
 }
 
@@ -146,6 +190,7 @@ exports.createSchemaCustomization = ({ actions }) => {
       description: String
       date: Date @dateformat
       updated_date: Date @dateformat
+      category: String
       result: String
       relatedPosts: [String!]
       hidden: Boolean

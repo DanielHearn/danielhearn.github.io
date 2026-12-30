@@ -1,46 +1,49 @@
 /**
- * Bio component that queries for data
- * with Gatsby's useStaticQuery component
- *
- * See: https://www.gatsbyjs.com/docs/how-to/querying-data/use-static-query/
+ * Site navigation: home, one link per category, then a search icon.
  */
 
 import * as React from "react"
 import { Link } from "gatsby"
+import { categories } from "../../categories"
 
-const Bio = () => {
-  return (
-    <div className="nav">
-      <div>
-        <h4>
-          <Link to="/" itemProp="url">
-            <span>Home</span>
-          </Link>
-        </h4>
-      </div>
-      <div>
-        <h4>
-          <Link to="/tags/review/" itemProp="url">
-            <span>Reviews</span>
-          </Link>
-        </h4>
-      </div>
-      <div>
-        <h4>
-          <Link to="/tags/opinion/" itemProp="url">
-            <span>Opinion</span>
-          </Link>
-        </h4>
-      </div>
-      <div>
-        <h4>
-          <Link to="/search/" itemProp="url">
-            <span>Search</span>
-          </Link>
-        </h4>
-      </div>
-    </div>
-  )
-}
+const Nav = () => (
+  <nav className="nav">
+    <Link to="/" activeClassName="nav--active">
+      Home
+    </Link>
+    {categories.map(category => (
+      <Link
+        key={category.slug}
+        to={`/${category.slug}/`}
+        className={`category--${category.slug}`}
+        activeClassName="nav--active"
+        partiallyActive
+      >
+        {category.name}
+      </Link>
+    ))}
+    <Link
+      to="/search/"
+      className="nav__search"
+      activeClassName="nav--active"
+      aria-label="Search"
+      title="Search"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        width="18"
+        height="18"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        aria-hidden="true"
+      >
+        <circle cx="11" cy="11" r="7" />
+        <path d="M20 20l-4-4" />
+      </svg>
+    </Link>
+  </nav>
+)
 
-export default Bio
+export default Nav

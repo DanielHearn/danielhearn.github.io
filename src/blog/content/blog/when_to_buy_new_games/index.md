@@ -1,4 +1,5 @@
 ---
+category: "board-games"
 title: When to Buy New Games?
 date: "2023-05-07T22:12:03.284Z"
 updated_date: "2024-01-24T12:12:03.284Z"
