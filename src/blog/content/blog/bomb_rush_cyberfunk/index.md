@@ -1,7 +1,7 @@
 ---
 title: Bomb Rush Cyberfunk  Review
 date: "2024-05-25T12:00:00.000Z"
-description: "The Royal Limited is a fantastic strategic and thematic solo game."
+description: "Bomb Rush Cyberfunk is a worthy successor to Jet Set Radio Future, though it has some minor issues."
 tags: ["Review", "Highly Recommend", "Video Game"]
 thumbnail: "./the_royal_limited.png"
 pros: []
