@@ -2,7 +2,7 @@
 category: "board-games"
 title: Waypoints Review
 date: "2023-11-29T12:00:00.000Z"
-updated_date: "2023-11-30T12:00:00.000Z"
+updated_date: "2026-12-30T12:00:00.000Z"
 description: "Waypoints is a fantastic roll and write that meshes perfectly with its theme."
 tags:
   ["Board Games", "Review", "Solo Review", "Highly Recommend", "Print and Play"]
@@ -12,7 +12,7 @@ pros:
     "Great art and visual design",
     "Simple yet effective mechanics",
     "Theme meshes well with gameplay",
-    "Three maps with different mechanics adds variety",
+    "Five maps with different mechanics adds variety",
     "Different starting points and game goals keep each game slightly different",
     "Great game length, with just the right amount of decisions without repetition",
   ]
@@ -32,6 +32,13 @@ relatedPosts:
 hidden: false
 ---
 
+<aside class="update-panel">
+<p class="update-panel__title">Update: December 30, 2026</p>
+
+There are now **five maps** available for Waypoints, up from the three covered in this review.
+
+</aside>
+
 ![Waypoints pages](./wp_spread_hori.jpg)
 
 I bought Waypoints directly from [Postmark Games](https://www.postmarkgames.com/waypoints) for £4.
@@ -44,7 +51,7 @@ _Battle the elements in Waypoints as you hike through a landscape of mountains, 
 
 ### Components
 
-Waypoints, like others from Postmark Games, is only available for print and play. Currently you get access to three maps each with their own mechanics and achievements, with more planned for the future without additional cost. You can either write directly on the printed sheets or laminate them, though I prefer keeping the sheets to look back on in the future. Any number of players can play, though you will need a sheet for each player.
+Waypoints, like others from Postmark Games, is only available for print and play. Currently you get access to five maps each with their own mechanics and achievements. You can either write directly on the printed sheets or laminate them, though I prefer keeping the sheets to look back on in the future. Any number of players can play, though you will need a sheet for each player.
 
 ### Gameplay
 
@@ -52,7 +59,7 @@ As the name suggests, Waypoints is a roll and write about exploring a map while 
 
 ![Waypoints map 1](./wp_map_1.jpg)
 
-Each game starts with randomly selecting a special scoring condition for this game that adds some extra points based on your actions. The mechanics and scoring can differ between the current three maps, but the core mechanics stay the same. With each game consisting of four hikes each ending with a scoring goal you choose from the journal, while all other scoring is completed at the end of the game.
+Each game starts with randomly selecting a special scoring condition for this game that adds some extra points based on your actions. The mechanics and scoring can differ between maps, but the core mechanics stay the same. With each game consisting of four hikes each ending with a scoring goal you choose from the journal, while all other scoring is completed at the end of the game.
 
 Each hike involves rolling a die and following the weather condition at that spot on the hike weather tracker until you reach the end of that tracker. These weather conditions limit how many contour and grid lines you can cross on that turn, this means that planning is essential. With many hills, mountains and rivers impacting your routes as you need to start at the previous waypoint and end on a new waypoint within that distance.
 
