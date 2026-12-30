@@ -10,16 +10,16 @@ pros:
     "Fairly affordable at £20 for physical and £8 digital",
     "Digital version comes with a print and play card deck",
     "Focus on exploration and storytelling felt better for me than other solo roleplaying games",
-    "Can choose more in depth combat or exploration events based upon class choice",
+    "Can choose more in-depth combat or exploration events based upon class choice",
     "One expansion book available with more coming",
     "Job deck expansions available to expand on mechanics without bloating game systems",
-    "Cheap patreon for monthly new content",
+    "Cheap Patreon for monthly new content",
   ]
 cons:
   [
     "No guided story in the base game, so starting off on your first game might be more difficult as you have yet to be immersed in the world",
     "Lack of complex or stat based combat might put some off",
-    "Limited descriptions of biomes and locations in the base game. While the Roomlands expansion improves this by adding more to help world-building",
+    "Limited descriptions of biomes and locations in the base game, while the Roomlands expansion improves this by adding more to help world-building",
   ]
 review: "Highly Recommended"
 buy_links:
@@ -27,7 +27,7 @@ buy_links:
     "Digital: https://www.colostle.com/product-page/colostle-digital-content-pack",
     "Physical: https://www.colostle.com/product-page/colostle-complete-edition-hardback",
   ]
-conclusion: "Colostle is a great solo journaling game. Providing just enough theming and atmosphere for you to make up the context to connect everything together. The large rooms in an endless castle works well for providing a unique setting while the rest being somewhat traditional high fantasy making it a somewhat familiar roleplaying world. Resulting in both exploration and combat being satisfying and fun over your entire adventure."
+conclusion: "Colostle is a great solo journaling game, providing just enough theming and atmosphere for you to make up the context to connect everything together. The large rooms in an endless castle work well for providing a unique setting while the rest is somewhat traditional high fantasy making it a somewhat familiar roleplaying world. Resulting in both exploration and combat being satisfying and fun over your entire adventure."
 relatedPosts:
   - "/mindburners_into_the_void/"
   - "/iron_helm/"
@@ -54,7 +54,7 @@ _Colostle playing cards_
 
 ### World
 
-The key to any roleplaying game is the setting and themes of the game, though many can feel derivative. But Colostle hits it perfectly here, you live in a huge room within a massive castle that seems almost endless. Within each room there can be many biomes containing mountains, oceans, forests, cities and much more. Huge doors and passageways provide connections between the rooms, with a map showing a layout of the canon rooms within the world. The rest of the game is mostly traditional High fantasy with some magic and creatures such as goblins. But Colostle also introduces chess rooks that acts as automatons wondering the rooms and potentially even fighting you, these can be as large as buildings. I found these really helped cement the game's setting especially as I played as a the followed class which has a small rook known as a rookling acting as pet and ally on your adventures.
+The key to any roleplaying game is the setting and themes of the game, though many can feel derivative. But Colostle hits it perfectly here, you live in a huge room within a massive castle that seems almost endless. Within each room there can be many biomes containing mountains, oceans, forests, cities and much more. Huge doors and passageways provide connections between the rooms, with a map showing a layout of the canon rooms within the world. The rest of the game is mostly traditional high fantasy with some magic and creatures such as goblins. But Colostle also introduces chess rooks that act as automatons wandering the rooms and potentially even fighting you, these can be as large as buildings. I found these really helped cement the game's setting especially as I played as the Followed class which has a small rook known as a rookling acting as a pet and ally on your adventures.
 
 ![Official art showing the setting and characters representing each class](./colostle_art.jpg)
 _Official art showing the setting and characters representing each class_
@@ -66,39 +66,39 @@ Gameplay involves exploration potentially followed by a combat phase depending o
 ![Character sheet with their example of how a journal entry might look](./colostle_character_sheet.png)
 _Character sheet with their example of how a journal entry might look_
 
-The class you pick adds a theming to your character and helps build your backstory. But also changes how many cards you can draw during exploration and combat. A high exploration class will have more things happen during exploration such as locations, events, people etc. You are free to interpret the cards however you like in any order, such as a village being attacked by a rook or a village inside of a rook. This helps guide the gameplay while letting you use your imagination. Each card has tables describing what they mean with different impacts depending on the card colour.
+The class you pick adds a theme to your character and helps build your backstory, but also changes how many cards you can draw during exploration and combat. A high exploration class will have more things happen during exploration such as locations, events, people etc. You are free to interpret the cards however you like in any order, such as a village being attacked by a rook or a village inside of a rook. This helps guide the gameplay while letting you use your imagination. Each card has tables describing what they mean with different impacts depending on the card colour.
 
 ![Exploration table example](./colostle_table.png)
 _Exploration table example_
 
-Some cards might have additional cards drawn, such as types items you might pickup. This results in some exploration phases being fairly simple while others could have a complex chain of events. For example during one exploration my character was caught and imprisoned in a goblin village in a deep valley as massive rooks fought nearby, resulting in a medium rook being scared into rampaging through the valley destroying the village and damaging our cage. This injured my character with an exploration wound but helped us escape into a complex network of tunnels that the goblins had been exploring.
+Some cards might have additional cards drawn, such as types of items you might pick up. This results in some exploration phases being fairly simple while others could have a complex chain of events. For example during one exploration my character was caught and imprisoned in a goblin village in a deep valley as massive rooks fought nearby, resulting in a medium rook being scared into rampaging through the valley destroying the village and damaging our cage. This injured my character with an exploration wound but helped us escape into a complex network of tunnels that the goblins had been exploring.
 
-![Example of how a exploration phase card draw might look like](./colostle_explore.jpg)
-_Example of how a exploration phase card draw might look like_
+![Example of how an exploration phase card draw might look](./colostle_explore.jpg)
+_Example of how an exploration phase card draw might look_
 
-Combat is fairly simple, which may put off players expecting more complex and challenging combat. First you create the opponent which might be another person or a rook, these each have their own smaller tables to generate how they fight. Enemies will draw a certain number of cards based on their strength and size then you draw cards based on your combat score. Next you need to play one of your cards to counter the next card the enemy plays, this is ideally of a higher card value to win that combat. If you lose combat you take a wound against your exploration or combat score. You continue to fight until the opponent has used all of their cards.
+Combat is fairly simple, which may put off players expecting more complex and challenging combat. First you create the opponent which might be another person or a rook; these each have their own smaller tables to generate how they fight. Enemies will draw a certain number of cards based on their strength and size then you draw cards based on your combat score. Next you need to play one of your cards to counter the next card the enemy plays, this is ideally of a higher card value to win that combat. If you lose combat you take a wound against your exploration or combat score. You continue to fight until the opponent has used all of their cards.
 
-To win against the opponent you need to win a majority of the attacks. If either of your scores reaches zero then that character has been killed. This does add some danger to your adventures, but I generally found it easy to heal wounds and avoid combat during exploration if a fight felt like it would be dangerous such as fighting against massive rook.
+To win against the opponent you need to win a majority of the attacks. If either of your scores reaches zero then that character has been killed. This does add some danger to your adventures, but I generally found it easy to heal wounds and avoid combat during exploration if a fight felt like it would be dangerous such as fighting against a massive rook.
 
 ![Example of a combat encounter against a medium rook as a character with four combat score, they would win but take a wound in the process](./colostle_combat.jpg)
 _Example of a combat encounter against a medium rook as a character with four combat score, they would win but take a wound in the process_
 
-Throughout your adventures you will find many rooms with various biomes and locations. Including villages, cities, oceans and whatever your mind can come up with. Cities provide shops, the hunters guild, homes and many useful amenities. The exploration tables for the cards are the same regardless of biome and location unless you are exploring the oceans which have their own set of tables and encounters. I think the lack of biome specific encounters is one of the few problems with the base game but is improved upon by new biomes and encounter tables in the expansions.
+Throughout your adventures you will find many rooms with various biomes and locations, including villages, cities, oceans and whatever your mind can come up with. Cities provide shops, the hunters guild, homes and many useful amenities. The exploration tables for the cards are the same regardless of biome and location unless you are exploring the oceans which have their own set of tables and encounters. I think the lack of biome specific encounters is one of the few problems with the base game but is improved upon by new biomes and encounter tables in the expansions.
 
-Your journey continues until you complete your calling and decide to finish your character there or your character becomes lost due to having enough wounds to reduce a exploration or combat score to zero. This means your time spent on a single character will likely go on for many hours, compared to a shorter experience in games such as Notorious. Colostle doesn't have an action mode like Notorious but your game length will mainly depend on how long you spend writing as I can often write at least an A4 page for a single exploration phase.
+Your journey continues until you complete your calling and decide to finish your character there or your character becomes lost due to having enough wounds to reduce an exploration or combat score to zero. This means your time spent on a single character will likely go on for many hours, compared to a shorter experience in games such as Notorious. Colostle doesn't have an action mode like Notorious but your game length will mainly depend on how long you spend writing as I can often write at least an A4 page for a single exploration phase.
 
-So far this is the only solo RPG that I’ve been able to get into. I think its mainly due to the focus on world-building without complicated mechanics, letting your imagination run wild based on simple prompts from your cards. It's often like solving a puzzle of your creation when connecting the cards, with no wrong option.
+So far this is the only solo RPG that I’ve been able to get into. I think it's mainly due to the focus on world-building without complicated mechanics, letting your imagination run wild based on simple prompts from your cards. It's often like solving a puzzle of your creation when connecting the cards, with no wrong option.
 
 ### Settlements
 
-Most locations your come across on your adventures won't provide any mechanical benefits apart from cities. There are no pre-designed cities in the base game but there are various tables to help design the city. Working out the placement of locations and amenities such as merchants, taverns, hunting guild, homes you can buy. As you adventure you will collect treasures that can be traded in for items at merchants or saved up to purchase a home. Homes not only provide a place for your character to rest for healing wounds but also enables fast traveling back to the city instead of relying on luck during exploration to find a city card. While the items from merchants provide roleplaying and mechanic driven benefits to aid in exploration and combat.
+Most locations you come across on your adventures won't provide any mechanical benefits apart from cities. There are no pre-designed cities in the base game but there are various tables to help design the city. This involves working out the placement of locations and amenities such as merchants, taverns, hunting guild, homes you can buy. As you adventure you will collect treasures that can be traded in for items at merchants or saved up to purchase a home. Homes not only provide a place for your character to rest for healing wounds but also enable fast travelling back to the city instead of relying on luck during exploration to find a city card. While the items from merchants provide roleplaying and mechanic driven benefits to aid in exploration and combat.
 
 ![Example of an item available from a merchant](./colostle_items.png)
 _Example of an item available from a merchant_
 
 ### Battlements
 
-The book tries to keep the Battlements as a spoilers as it is meant for later in the game game, so I'll keep any details brief here. The Battlements acts as a new biome with a much higher difficulty so adventuring up there is dangerous and requires exploring for sometime before you will be able to travel there.
+The book tries to keep the Battlements as spoilers as it is meant for later in the game, so I'll keep any details brief here. The Battlements act as a new biome with a much higher difficulty so adventuring up there is dangerous and requires exploring for some time before you will be able to travel there.
 
 ### Roomlands Expansion
 
@@ -116,7 +116,7 @@ Three jobs are currently available via separate job decks available to buy or pr
 
 ### Colostle Patreon
 
-There is a patreon available for £2 a month, with monthly posts adding new art, locations and all kinds of content to aid in your Colostle adventure. This content is often part of the next expansion so it acts as a way to see what is coming up while being in bite sized pieces. There is also a Discord channel open for the everyone where you can ask questions or talk with other players.
+There is a Patreon available for £2 a month, with monthly posts adding new art, locations and all kinds of content to aid in your Colostle adventure. This content is often part of the next expansion so it acts as a way to see what is coming up while being in bite sized pieces. There is also a Discord channel open for everyone where you can ask questions or talk with other players.
 
 ### Multiplayer
 

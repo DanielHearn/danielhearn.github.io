@@ -2,7 +2,7 @@
 category: "board-games"
 title: "Mindburners: Into the Void Review (Solo Mode)"
 date: "2023-08-31T12:12:03.284Z"
-description: "Mindburners Into the Void is a small but clever drafting tableau builder."
+description: "Mindburners: Into the Void is a small but clever drafting tableau builder."
 tags: ["Board Games", "Review", "Solo Review", "Recommend", "Print and Play"]
 thumbnail: "./mindburners_v.jpg"
 pros:
@@ -37,7 +37,7 @@ hidden: false
 
 I reviewed the Print and Play version available from PNP Arcade for $4.50.
 
-Tableau builders are one of my favourite genres and Mindburners: Into the Void has cemented its place as one of my go-tos. This was also my first Nathan Meunier games and have since started collecting more due to the impression this one left one me.
+Tableau builders are one of my favourite genres and Mindburners: Into the Void has cemented its place as one of my go-tos. This was also my first Nathan Meunier game, and I have since started collecting more due to the impression this one left on me.
 
 ### Official Description
 
@@ -45,7 +45,7 @@ _Mindburners: Into the Void is a strategic cyber-occult card drafting and arrang
 
 ### Components
 
-Mindburners: Into the Void consists of 18 cards, each containing great art and theming along with a suit, base value, symbols, binary value, basic ability and install ability. It is print and play only exclusively on PNP Arcade with no print on demand copies available.
+Mindburners: Into the Void consists of 18 cards, each containing great art and theming along with a suit, base value, symbols, binary value, basic ability and install ability. It is print and play exclusively on PNP Arcade with no print on demand copies available.
 
 It can be played with 1-2 players with this review focusing on the solo AI, though the game is very similar in both.
 
@@ -60,10 +60,10 @@ _First five drafted cards_
 
 To start you shuffle the deck and draw five cards keeping them facedown. Then give one to start the AI’s tableau.
 
-![First player card choice with four choices after the bot take one](./mindburners_v_first_player_choice.jpg)
-_First player card choice with four choices after the bot take one_
+![First player card choice with four choices after the bot takes one](./mindburners_v_first_player_choice.jpg)
+_First player card choice with four choices after the bot takes one_
 
-Next you can look at the drawn cards and pick one to add to your tableau. After adding your card, you then flip the drawn cards facedown and shuffle them. Then again giving a random card to the AI’s tableau.
+Next you can look at the drawn cards and pick one to add to your tableau. After adding your card, you then flip the drawn cards facedown and shuffle them. Then again give a random card to the AI’s tableau.
 
 ![First player card added into the tableau](./mindburners_v_first_cards.jpg)
 _First player card added into the tableau_
@@ -94,17 +94,17 @@ In the solo mode the AI cards are flipped over once both drafts have been comple
 ![After re-ordering the tableau cards](./mindburners_v_order.jpg)
 _After re-ordering the tableau cards_
 
-Next, you can freely reorder your tableau to take advantage of abilities and binary combinations. This feels great due to the amount of scoring options on each card. With the basic abilities combining well with the card suites, binary and symbols.
+Next, you can freely reorder your tableau to take advantage of abilities and binary combinations. This feels great due to the amount of scoring options on each card. With the basic abilities combining well with the card suits, binary and symbols.
 
 ![Install two tableau cards](./mindburners_v_install.jpg)
-_Install two tableau card_
+_Install two tableau cards_
 
-Along with reordering you then need to choose two cards to install. An installed card gains additional points based upon its scoring criteria in the bottom white section of the card. This criteria can be impacted by another of the other card mechanics, allowing for some combos.
+Along with reordering you then need to choose two cards to install. An installed card gains additional points based upon its scoring criteria in the bottom white section of the card. These criteria can be impacted by another of the card mechanics, allowing for some combos.
 
 I did feel that the installed card criteria was often less interesting than the basic abilities. With one card having a fixed additional score meaning it didn't have any way to combo with other cards.
 
 ### Scoring
 
-Scoring has a slight change compared 2 player to accommodate that the AI cannot place cards effectively. This does make it harder than 2 player, but I found that even if I got similar scores between multiple games, the AI score would fluctuate a lot. Making it feel less satisfying to get the win as I didn’t feel like I earned it. With it being more based on the randomness of the AI than any of my choices. Though to get a good score you really have to get good drafts to maximise the basic abilities with installed cards giving you the extra edge needed to win.
+Scoring has a slight change compared to 2 player to accommodate that the AI cannot place cards effectively. This does make it harder than 2 player, but I found that even if I got similar scores between multiple games, the AI score would fluctuate a lot, making it feel less satisfying to get the win as I didn’t feel like I earned it. With it being more based on the randomness of the AI than any of my choices. Though to get a good score you really have to get good drafts to maximise the basic abilities with installed cards giving you the extra edge needed to win.
 
 ### Conclusion

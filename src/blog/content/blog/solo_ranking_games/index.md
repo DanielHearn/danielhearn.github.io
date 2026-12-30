@@ -11,13 +11,13 @@ hidden: false
 
 _This is my top solo ranking of all board games along with a ranking of print and play games I have played as of 24th January 2024_
 
-This list includes games that have solo modes or require expansions to have a solo mode. But does not consider the multiplayer modes in any way. This list also mixes games regardless of size and complexity.
+This list includes games that have solo modes or require expansions to have a solo mode, but does not consider the multiplayer modes in any way. This list also mixes games regardless of size and complexity.
 
 ## Top 20 Solo Games
 
 <ol reversed>
   <li>Unsurmountable</li>
-  <li>Palm Island</a></li>
+  <li>Palm Island</li>
   <li><a href="https://danielhearn.co.uk/blog/mindburners_into_the_void">Mindburners: Into The Void</a></li>
   <li><a href="https://danielhearn.co.uk/blog/death_valley">Death Valley</a></li>
   <li>ROVE: Results-Oriented Versatile Explorer</li>
@@ -44,7 +44,7 @@ This list includes games that have solo modes or require expansions to have a so
   <li>At The Helm</li>
   <li>Ragemore</li>
   <li><a href="https://danielhearn.co.uk/blog/spaceshipped">SpaceShipped</a></li>
-  <li>Palm Island</a></li>
+  <li>Palm Island</li>
   <li>Ugly Gryphon Inn</li>
   <li>Skulls of Sedlec <i>Requires expansion</i></li>
   <li>Unsurmountable</li>

@@ -2,15 +2,15 @@
 category: "board-games"
 title: My Review Methodology
 date: "2023-05-12T19:00:00.00Z"
-description: "Explanation of my reviews methodology."
+description: "Explanation of my review methodology."
 tags: ["Board Games", "Opinion"]
 relatedPosts: ["/when_to_buy_new_games/", "/solo_ranking_button_shy_games/"]
 hidden: false
 ---
 
-While I use a an x out of 10 review system on BoardGameGeek, here I
+While I use an x out of 10 review system on BoardGameGeek, here I
 instead classify games as: Highly Recommended, Recommended, Pick up on
-Sale, Do Not Recommend. I also print and play games so for games that I
+Sale, Do Not Recommend. I also print and play games, so for games that I
 have printed I will not review the quality of the components other than
 the art.
 
