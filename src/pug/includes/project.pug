@@ -1,7 +1,7 @@
 //- includes/project.pug
 a.project(href=project.link || '', class=project.class || '')
   div.project__image-container
-    img.project__image(src=project.image)
+    img.project__image(src=project.image, alt=project.title, loading="lazy", decoding="async")
   div.project__info
     p.project__title.text--medium #{project.title}
     if project.desc
