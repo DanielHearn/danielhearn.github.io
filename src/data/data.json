@@ -43,7 +43,7 @@
     },
     {
       "title": "Downpen",
-      "desc": "Node script for exporting all of a CodePen user's pens.",
+      "desc": "Chrome and Firefox extension for backing up a CodePen user's Pens.",
       "image": "img/downpen.jpeg",
       "link": "https://github.com/DanielHearn/downpen"
     },
