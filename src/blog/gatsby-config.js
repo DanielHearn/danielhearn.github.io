@@ -6,7 +6,7 @@ const filterVisiblePosts = posts =>
 /**
  * @type {import('gatsby').GatsbyConfig}
  */
-const siteUrl = `https://danielhearn.co.uk/blog`
+const siteUrl = `https://www.danielhearn.co.uk/blog`
 const prefixThumbnailUrl = thumbnail => {
   const src = thumbnail?.childImageSharp?.resize?.src
   if (!src) return thumbnail
@@ -88,12 +88,19 @@ module.exports = {
       summary: `. Outside of developing software, I enjoy playing board and video games.`,
     },
     description: `Board game reviews and opinion.`,
-    siteUrl: `https://danielhearn.co.uk`,
+    siteUrl: `https://www.danielhearn.co.uk`,
     bggUrl: `https://boardgamegeek.com/user/Danhearn`,
   },
   pathPrefix: `/blog`,
   plugins: [
     `gatsby-plugin-image`,
+    {
+      resolve: `gatsby-plugin-sitemap`,
+      options: {
+        // Search and error pages are not useful to search engines.
+        excludes: [`/search/`, `/404/`, `/404.html`, `/dev-404-page/`],
+      },
+    },
     {
       resolve: `gatsby-source-filesystem`,
       options: {

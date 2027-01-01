@@ -1,0 +1,21 @@
+# Crawlers and AI assistants are welcome to index and cite this site.
+User-agent: *
+Allow: /
+
+# AI crawlers and assistants: explicitly allowed.
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://www.danielhearn.co.uk/sitemap.xml
+Sitemap: https://www.danielhearn.co.uk/blog/sitemap-index.xml

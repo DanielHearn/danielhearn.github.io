@@ -16,6 +16,7 @@
     "gatsby-plugin-json-output": "^1.2.0",
     "gatsby-plugin-manifest": "^5.9.0",
     "gatsby-plugin-sharp": "^5.9.0",
+    "gatsby-plugin-sitemap": "^6.16.1",
     "gatsby-remark-images": "^7.9.0",
     "gatsby-remark-prismjs": "^7.9.0",
     "gatsby-remark-responsive-iframe": "^6.9.0",

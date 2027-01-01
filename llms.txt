@@ -1,0 +1,22 @@
+# Daniel Hearn
+
+> Daniel Hearn is a Senior Software Engineer at Dotdigital (Fresh Relevance). He builds full-stack web products with React, TypeScript, Python and Node.js, mentors developers, and writes about board games and video games.
+
+## Portfolio
+
+- [Home and about](https://www.danielhearn.co.uk/): Career history, skills and personal projects.
+- [Climate Monitor](https://www.danielhearn.co.uk/climate-monitor.html): Final-year university project, an IoT climate monitoring system with a web app (Raspberry Pi, Vue, Python Flask, SQLite).
+
+## Blog: Gaming With Dan
+
+- [Blog home](https://www.danielhearn.co.uk/blog/): Board game and video game reviews and opinion.
+- [Board Games](https://www.danielhearn.co.uk/blog/board-games/): Reviews, solo play picks and print and play finds.
+- [Video Games](https://www.danielhearn.co.uk/blog/video-games/): Video game reviews.
+- [Tech](https://www.danielhearn.co.uk/blog/tech/): Software and development posts.
+
+## Optional
+
+- [Blog sitemap](https://www.danielhearn.co.uk/blog/sitemap-index.xml): All blog pages.
+- [Sitemap](https://www.danielhearn.co.uk/sitemap.xml): Main site pages.
+- [GitHub](https://github.com/DanielHearn): Source code for personal projects.
+- [Board Game Geek](https://boardgamegeek.com/user/Danhearn): Board game collection.
