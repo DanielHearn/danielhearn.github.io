@@ -6,15 +6,22 @@
  */
 
 import * as React from "react"
-import { useStaticQuery, graphql } from "gatsby"
+import { useStaticQuery, graphql, withPrefix } from "gatsby"
+
+// Used when a page has no image of its own. Lives in the root img/ folder,
+// which the deploy copies to the site root, so it is served at the domain root.
+const DEFAULT_IMAGE = "https://www.danielhearn.co.uk/img/og-card.png"
 
 /**
  * `pathname` is the page's path including the /blog prefix (Gatsby's
  * `location.pathname`). It is used for the canonical URL, so each page has
  * one address search engines index. `noindex` keeps a page out of search
  * results, e.g. a category with no visible posts yet.
+ *
+ * `image` is a site-root path from Gatsby image data (e.g. "/static/...png").
+ * Link-preview crawlers need an absolute URL, so it is resolved here.
  */
-const Seo = ({ description, title, pathname, noindex, children }) => {
+const Seo = ({ description, title, pathname, noindex, image, children }) => {
   const { site } = useStaticQuery(
     graphql`
       query {
@@ -37,6 +44,10 @@ const Seo = ({ description, title, pathname, noindex, children }) => {
   const canonical = pathname
     ? `${site.siteMetadata.siteUrl}${pathname}`
     : null
+  // withPrefix adds /blog in the prefixed build, matching where Gatsby serves the file.
+  const imageUrl = image
+    ? `${site.siteMetadata.siteUrl}${withPrefix(image)}`
+    : DEFAULT_IMAGE
 
   return (
     <>
@@ -48,6 +59,10 @@ const Seo = ({ description, title, pathname, noindex, children }) => {
       <meta property="og:description" content={metaDescription} />
       <meta property="og:type" content="website" />
       {canonical && <meta property="og:url" content={canonical} />}
+      <meta property="og:site_name" content={defaultTitle} />
+      <meta property="og:image" content={imageUrl} />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content={imageUrl} />
       <style
         dangerouslySetInnerHTML={{
           __html: `

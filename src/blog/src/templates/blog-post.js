@@ -200,6 +200,7 @@ export const Head = ({ data: { markdownRemark: post }, location }) => {
       title={post.frontmatter.title}
       description={post.frontmatter.description || post.excerpt}
       pathname={location.pathname}
+      image={post.frontmatter.thumbnail?.childImageSharp?.og?.src}
     />
   )
 }
@@ -229,6 +230,13 @@ export const pageQuery = graphql`
         review
         buy_links
         conclusion
+        thumbnail {
+          childImageSharp {
+            og: resize(width: 1200, height: 630) {
+              src
+            }
+          }
+        }
       }
 
       fields {
