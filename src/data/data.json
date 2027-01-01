@@ -19,7 +19,7 @@
   "projects": [
     {
       "title": "Heronym",
-      "desc": "Name generator with AI features.",
+      "desc": "Name generator with AI features, built with React.",
       "image": "img/heronym.jpeg",
       "link": "https://danielhearn.co.uk/heronym"
     },
