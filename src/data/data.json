@@ -19,7 +19,7 @@
   "projects": [
     {
       "title": "Heronym",
-      "desc": "Name generator for fantasy characters, built with React.",
+      "desc": "Name generator with AI features.",
       "image": "img/heronym.jpeg",
       "link": "https://danielhearn.co.uk/heronym"
     },
