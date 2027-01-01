@@ -56,8 +56,8 @@
     {
       "title": "University Project: Climate Monitor",
       "desc": "An IoT climate monitoring system and web app built for my final-year project.",
-      "image": "img/final_year_project.png",
-      "link": "https://danielhearn.co.uk/Final_801685.pdf"
+      "image": "img/climate_monitor_dashboard.png",
+      "link": "/climate-monitor.html"
     }
   ],
   "side_projects": [

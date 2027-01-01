@@ -396,6 +396,78 @@ nav .nav__content .nav__links a:hover {
   width: 100%;
 }
 
+.case-study__hero {
+  width: 100%;
+  max-width: 74em;
+  margin: 0 auto;
+  padding: 2em;
+  box-sizing: border-box;
+}
+.case-study__hero h1 {
+  margin: 0.25em 0;
+}
+.case-study__hero p {
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 40em;
+}
+
+.intro .case-study__hero h1 {
+  padding: 0;
+  max-width: none;
+}
+.intro .case-study__hero .case-study__button {
+  display: inline-block;
+  margin-top: 1.5em;
+  padding: 0.7em 1.4em;
+  border: 2px solid #9f8cff;
+  border-radius: 2em;
+}
+.intro .case-study__hero .case-study__button, .intro .case-study__hero .case-study__button:visited {
+  color: #9f8cff;
+}
+.intro .case-study__hero .case-study__button:hover {
+  background: #9f8cff;
+  color: #111827;
+  text-decoration: none;
+}
+
+.case-study ul,
+.case-study ol {
+  margin: 0.7em 0 0;
+  padding-left: 1.2em;
+  color: #343434;
+}
+.case-study ul li,
+.case-study ol li {
+  margin-top: 0.5em;
+}
+.case-study ul strong,
+.case-study ol strong {
+  display: block;
+  color: #020202;
+}
+
+.case-study__figure {
+  max-width: 40em;
+  margin: 0 auto 1.25em;
+}
+.case-study__figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  border-radius: 1.25rem;
+  box-sizing: border-box;
+}
+.case-study__figure figcaption {
+  margin-top: 0.5em;
+  color: #505050;
+}
+
+@media screen and (max-width: 50em) {
+  .case-study__hero {
+    padding: 2em 0;
+  }
+}
 html {
   height: 100%;
   box-sizing: border-box;

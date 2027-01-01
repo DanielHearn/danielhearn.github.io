@@ -1,15 +1,17 @@
 //- includes/head.pug
+- var metaTitle = pageTitle || 'Daniel Hearn | Senior Software Engineer'
+- var metaUrl = 'https://www.danielhearn.co.uk/' + (pagePath || '')
 head
   meta(charset="UTF-8")
   meta(name="viewport", content="width=device-width, initial-scale=1")
-  meta(name="description", content="Daniel Hearn is a Senior Software Engineer at Dotdigital, building full-stack products with React, TypeScript, Python and Node.js. See projects and writing.")
-  title Daniel Hearn | Senior Software Engineer
-  link(rel="canonical", href="https://www.danielhearn.co.uk/")
+  meta(name="description", content=pageDescription || 'Daniel Hearn is a Senior Software Engineer at Dotdigital, building full-stack products with React, TypeScript, Python and Node.js. See projects and writing.')
+  title= metaTitle
+  link(rel="canonical", href=metaUrl)
   meta(property="og:type", content="website")
   meta(property="og:site_name", content="Daniel Hearn")
-  meta(property="og:title", content="Daniel Hearn | Senior Software Engineer")
-  meta(property="og:description", content="Senior Software Engineer at Dotdigital, building full-stack products with React, TypeScript, Python and Node.js. See projects and writing.")
-  meta(property="og:url", content="https://www.danielhearn.co.uk/")
+  meta(property="og:title", content=metaTitle)
+  meta(property="og:description", content=pageDescription || 'Senior Software Engineer at Dotdigital, building full-stack products with React, TypeScript, Python and Node.js. See projects and writing.')
+  meta(property="og:url", content=metaUrl)
   meta(name="twitter:card", content="summary")
 
   script(type="application/ld+json").

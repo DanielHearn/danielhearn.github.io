@@ -1,0 +1,79 @@
+@import 'variables.scss';
+
+.case-study__hero {
+  width: 100%;
+  // Includes the side padding, so the text lines up with the cards in #content
+  max-width: $content-width + 4em;
+  margin: 0 auto;
+  padding: 2em;
+  box-sizing: border-box;
+  h1 {
+    margin: 0.25em 0;
+  }
+  p {
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 40em;
+  }
+}
+
+// Outranked by ".intro h1" and ".intro a" without the extra classes
+.intro .case-study__hero {
+  h1 {
+    padding: 0;
+    max-width: none;
+  }
+  .case-study__button {
+    display: inline-block;
+    margin-top: 1.5em;
+    padding: 0.7em 1.4em;
+    border: 2px solid #9f8cff;
+    border-radius: 2em;
+    &,
+    &:visited {
+      color: #9f8cff;
+    }
+    &:hover {
+      background: #9f8cff;
+      color: #111827;
+      text-decoration: none;
+    }
+  }
+}
+
+.case-study {
+  ul,
+  ol {
+    margin: 0.7em 0 0;
+    padding-left: 1.2em;
+    color: $light-text-colour;
+    li {
+      margin-top: 0.5em;
+    }
+    strong {
+      display: block;
+      color: $dark-text-colour;
+    }
+  }
+}
+
+.case-study__figure {
+  max-width: 40em;
+  margin: 0 auto 1.25em;
+  img {
+    width: 100%;
+    height: auto;
+    border: 1px solid rgba(17, 17, 17, 0.08);
+    border-radius: 1.25rem;
+    box-sizing: border-box;
+  }
+  figcaption {
+    margin-top: 0.5em;
+    color: $lighter-text-colour;
+  }
+}
+
+@media screen and (max-width: 50em) {
+  .case-study__hero {
+    padding: 2em 0;
+  }
+}

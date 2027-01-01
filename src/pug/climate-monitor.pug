@@ -1,0 +1,93 @@
+//- climate-monitor.pug
+- var pageTitle = 'Networked Climate Monitor | Daniel Hearn'
+- var pageDescription = 'Case study of my final-year university project: a modular IoT weather station with battery-powered sensor nodes, a Raspberry Pi base station and a Vue web app.'
+- var pagePath = 'climate-monitor.html'
+doctype html
+html(lang="en")
+  include includes/head.pug
+  body
+    nav
+      .nav__content
+        a.nav__title.nav__title--desktop.text--large(href="/")  Daniel Hearn
+        a.nav__title.nav__title--mobile.text--large(href="/")  Dan Hearn
+        div.nav__links
+          a.text--small(href="/#work") work
+          a.text--small(href="/#about") about
+          a.text--small(href="/blog/") blog
+    main
+      section.container.intro
+        .case-study__hero
+          p.text--small University of Portsmouth · Final-year project · May 2020
+          h1 Networked Climate Monitor
+          p.text--medium A modular, battery-powered weather station with its own web app for tracking indoor and outdoor climates.
+          a.case-study__button.text--small(href="/Final_801685.pdf") Read the full report (PDF, 5.6 MB)
+      #content.case-study
+        section.container.experience
+          h2.text--large.heading The problem
+          p.text--small
+            | Commercial weather stations can be expensive and are limited in how many places they can
+            | measure and which types of data they collect. I set out to build a more modular, affordable
+            | alternative that keeps all of its data on your own hardware.
+        section.container.experience
+          h2.text--large.heading How it works
+          ol.text--small
+            li
+              strong Sensor nodes
+              | Adafruit Feather microcontrollers with BME280 sensors measure temperature, humidity and
+              | pressure, then send readings over 433 MHz radio. Their batteries are optimised by sleeping
+              | in between readings.
+            li
+              strong Base station
+              | A Raspberry Pi receives and stores the readings. I built packet handling and optimisation
+              | functionality to avoid collisions and keep the radio channels safe.
+            li
+              strong Web app
+              | A Vue app shows recent and historical readings in charts, and manages sensors and settings.
+        figure.case-study__figure
+          img(src="/img/climate_monitor_dashboard.png", alt="Web app dashboard with a list of sensor nodes beside recent temperature, humidity and pressure readings and a battery level chart", width="1200", height="600", loading="lazy", decoding="async")
+          figcaption.text--small The dashboard in the finished web app.
+        section.container.experience
+          h2.text--large.heading Results
+          p.text--small
+            | I built a base station and two sensor nodes, then tested them against the requirements and
+            | gathered questionnaire feedback from 15 people. The functional tests all passed, though new
+            | sensors are added from the node itself rather than through the website as originally specified.
+          ul.text--small
+            li Estimated battery life of 222 to 336 days per node, depending on how often readings are taken, against a target of 2 months (calculated from power consumption).
+            li Support for up to 20 nodes, against a target of 10.
+            li Radio range of 56.5 m, short of the 100 m target.
+            li £161.55 for a base station and two nodes, over the £100 target.
+            li Temperature accuracy of ±1.0°C by the sensor's specification, short of the ±0.5°C target.
+        section.container.experience
+          h2.text--large.heading What I'd do differently
+          ul.text--small
+            li
+              strong Gather requirements from users
+              | My requirements came from background research. Interviewing people who do and don't use
+              | weather stations would have shown what they actually need.
+            li
+              strong Build the core features first
+              | I'd split features into primary and secondary, and limit overlapping tasks, so that delays
+              | have less impact on the essentials.
+            li
+              strong Check compatibility before designing
+              | I designed around MongoDB, then found during implementation that no recent version supported
+              | my Raspberry Pi. Moving to SQLite cost development time.
+            li
+              strong Write tests as I go
+              | Test-driven development would have saved rewriting code after the fact and improved its
+              | structure.
+            li
+              strong Design for reuse and live updates
+              | Building components in isolation with Storybook would have made them more reusable, and
+              | WebSockets would have been better than polling the API for settings changes.
+            li
+              strong Test with hands-on users
+              | Questionnaire participants only saw screenshots and videos. Hands-on sessions, with more
+              | existing weather station users, would have given better usability feedback.
+      section.container.footer
+        div
+          a.text--small(href="/") Home
+          a.text--small(href=links.github) Github
+          a.text--small(href=links.email) Email
+          a.text--small(href=links.blog) Blog

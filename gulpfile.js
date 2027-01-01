@@ -86,6 +86,7 @@ async function cleanDist() {
     './img',
     './index.html',
     './404.html',
+    './climate-monitor.html',
     './blog/',
   ])
 }

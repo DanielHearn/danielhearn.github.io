@@ -41,7 +41,7 @@ jobs:
       - name: Stage site
         run: |
           mkdir -p dist
-          cp index.html 404.html CNAME Final_801685.pdf dist/
+          cp index.html 404.html climate-monitor.html CNAME Final_801685.pdf dist/
           for path in css designs favicons img js blog assets; do
             if [ -d "$path" ]; then cp -R "$path" dist/; fi
           done

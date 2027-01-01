@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Case study of my final-year university project: a modular IoT weather station with battery-powered sensor nodes, a Raspberry Pi base station and a Vue web app."><title>Networked Climate Monitor | Daniel Hearn</title><link rel="canonical" href="https://www.danielhearn.co.uk/climate-monitor.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Daniel Hearn"><meta property="og:title" content="Networked Climate Monitor | Daniel Hearn"><meta property="og:description" content="Case study of my final-year university project: a modular IoT weather station with battery-powered sensor nodes, a Raspberry Pi base station and a Vue web app."><meta property="og:url" content="https://www.danielhearn.co.uk/climate-monitor.html"><meta name="twitter:card" content="summary"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Daniel Hearn",
+  "url": "https://www.danielhearn.co.uk/",
+  "jobTitle": "Senior Software Engineer",
+  "sameAs": [
+    "https://github.com/DanielHearn",
+    "https://www.danielhearn.co.uk/blog/"
+  ]
+}
+</script><link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png?v=PY4g3aXj6y"><link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png?v=PY4g3aXj6y"><link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png?v=PY4g3aXj6y"><link rel="manifest" href="/favicons/site.webmanifest?v=PY4g3aXj6y"><link rel="mask-icon" href="/favicons/safari-pinned-tab.svg?v=PY4g3aXj6y" color="#5bbad5"><link rel="shortcut icon" href="/favicons/favicon.ico?v=PY4g3aXj6y"><meta name="msapplication-TileColor" content="#da532c"><meta name="msapplication-config" content="/favicons/browserconfig.xml?v=PY4g3aXj6y"><meta name="theme-color" content="#ffffff"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="font" href="https://fonts.gstatic.com/s/poppins/v15/pxiEyp8kv8JHgFVrJJfecg.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8JHgFVrLDD4Z1xlFQ.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/main.css"><style>@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/poppins/v15/pxiEyp8kv8JHgFVrJJfecg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8JHgFVrLDD4Z1xlFQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}</style><script async src="https://www.googletagmanager.com/gtag/js?id=G-Z5M9KXN76E"></script><script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-Z5M9KXN76E');</script></head><body><nav><div class="nav__content"><a class="nav__title nav__title--desktop text--large" href="/"> Daniel Hearn</a><a class="nav__title nav__title--mobile text--large" href="/"> Dan Hearn</a><div class="nav__links"><a class="text--small" href="/#work">work</a><a class="text--small" href="/#about">about</a><a class="text--small" href="/blog/">blog</a></div></div></nav><main><section class="container intro"><div class="case-study__hero"><p class="text--small">University of Portsmouth · Final-year project · May 2020</p><h1>Networked Climate Monitor</h1><p class="text--medium">A modular, battery-powered weather station with its own web app for tracking indoor and outdoor climates.</p><a class="case-study__button text--small" href="/Final_801685.pdf">Read the full report (PDF, 5.6 MB)</a></div></section><div class="case-study" id="content"><section class="container experience"><h2 class="text--large heading">The problem</h2><p class="text--small">Commercial weather stations can be expensive and are limited in how many places they can
+measure and which types of data they collect. I set out to build a more modular, affordable
+alternative that keeps all of its data on your own hardware.</p></section><section class="container experience"><h2 class="text--large heading">How it works</h2><ol class="text--small"><li><strong>Sensor nodes</strong>Adafruit Feather microcontrollers with BME280 sensors measure temperature, humidity and
+pressure, then send readings over 433 MHz radio. Their batteries are optimised by sleeping
+in between readings.</li><li><strong>Base station</strong>A Raspberry Pi receives and stores the readings. I built packet handling and optimisation
+functionality to avoid collisions and keep the radio channels safe.</li><li><strong>Web app</strong>A Vue app shows recent and historical readings in charts, and manages sensors and settings.</li></ol></section><figure class="case-study__figure"><img src="/img/climate_monitor_dashboard.png" alt="Web app dashboard with a list of sensor nodes beside recent temperature, humidity and pressure readings and a battery level chart" width="1200" height="600" loading="lazy" decoding="async"><figcaption class="text--small">The dashboard in the finished web app.</figcaption></figure><section class="container experience"><h2 class="text--large heading">Results</h2><p class="text--small">I built a base station and two sensor nodes, then tested them against the requirements and
+gathered questionnaire feedback from 15 people. The functional tests all passed, though new
+sensors are added from the node itself rather than through the website as originally specified.</p><ul class="text--small"><li>Estimated battery life of 222 to 336 days per node, depending on how often readings are taken, against a target of 2 months (calculated from power consumption).</li><li>Support for up to 20 nodes, against a target of 10.</li><li>Radio range of 56.5 m, short of the 100 m target.</li><li>£161.55 for a base station and two nodes, over the £100 target.</li><li>Temperature accuracy of ±1.0°C by the sensor's specification, short of the ±0.5°C target.</li></ul></section><section class="container experience"><h2 class="text--large heading">What I'd do differently</h2><ul class="text--small"><li><strong>Gather requirements from users</strong>My requirements came from background research. Interviewing people who do and don't use
+weather stations would have shown what they actually need.</li><li><strong>Build the core features first</strong>I'd split features into primary and secondary, and limit overlapping tasks, so that delays
+have less impact on the essentials.</li><li><strong>Check compatibility before designing</strong>I designed around MongoDB, then found during implementation that no recent version supported
+my Raspberry Pi. Moving to SQLite cost development time.</li><li><strong>Write tests as I go</strong>Test-driven development would have saved rewriting code after the fact and improved its
+structure.</li><li><strong>Design for reuse and live updates</strong>Building components in isolation with Storybook would have made them more reusable, and
+WebSockets would have been better than polling the API for settings changes.</li><li><strong>Test with hands-on users</strong>Questionnaire participants only saw screenshots and videos. Hands-on sessions, with more
+existing weather station users, would have given better usability feedback.</li></ul></section></div><section class="container footer"><div><a class="text--small" href="/">Home</a><a class="text--small" href="https://github.com/DanielHearn">Github</a><a class="text--small" href="mailto:dan@danielhearn.co.uk">Email</a><a class="text--small" href="https://danielhearn.co.uk/blog">Blog</a></div></section></main></body></html>
