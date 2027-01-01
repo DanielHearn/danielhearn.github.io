@@ -19,43 +19,43 @@
   "projects": [
     {
       "title": "Heronym",
-      "desc": "Name generator with AI features, built with React.",
+      "desc": "Name generator with AI features, built with React",
       "image": "img/heronym.jpeg",
       "link": "https://danielhearn.co.uk/heronym"
     },
     {
       "title": "Streamist",
-      "desc": "Vue app for watching multiple Twitch streams in one place.",
+      "desc": "Vue app for watching multiple Twitch streams",
       "image": "img/streamist.jpeg",
       "link": "https://danielhearn.co.uk/streamist"
     },
     {
       "title": "Korean Handbook",
-      "desc": "Vue app covering the basics of the Korean language.",
+      "desc": "Vue app covering the basics of the Korean language",
       "image": "img/korean.png",
       "link": "https://danielhearn.co.uk/korean-handbook/"
     },
     {
       "title": "CSS Loaders",
-      "desc": "Collection of CSS loading animations, built with React.",
+      "desc": "Collection of CSS loading animations, built with React",
       "image": "img/css_loaders.jpeg",
       "link": "https://danielhearn.co.uk/css-loaders/"
     },
     {
       "title": "Downpen",
-      "desc": "Chrome and Firefox extension for backing up a CodePen user's Pens.",
+      "desc": "Browser extension for backing up a CodePen user's data",
       "image": "img/downpen.jpeg",
       "link": "https://github.com/DanielHearn/downpen"
     },
     {
       "title": "Gaming With Dan",
-      "desc": "My board game and video game blog, built with Gatsby.",
+      "desc": "My board game and video game blog, built with Gatsby",
       "image": "img/blog_thumbnail.png",
       "link": "https://danielhearn.co.uk/blog"
     },
     {
       "title": "University Project: Climate Monitor",
-      "desc": "An IoT climate monitoring system and web app built for my final-year project.",
+      "desc": "An IoT climate monitoring system and web app built for my final-year project",
       "image": "img/climate_monitor_dashboard.png",
       "link": "/climate-monitor.html"
     }
