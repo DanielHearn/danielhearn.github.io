@@ -18,6 +18,12 @@
   ],
   "projects": [
     {
+      "title": "Mapivra",
+      "desc": "Interactive 3D game maps, built with Three.js",
+      "image": "img/mapivra.jpeg",
+      "link": "https://danielhearn.co.uk/mapivra/"
+    },
+    {
       "title": "Heronym",
       "desc": "Name generator with AI features, built with React",
       "image": "img/heronym.jpeg",
